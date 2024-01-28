@@ -1,6 +1,4 @@
 ## Designs
->work by Rosa & Ralph
-
 
 Ralph and Rosa have taken on the task of working on the design of UltiTV - Commentary Tool. As a team, we began by sketching a wireflow, which we then digitally translated into Figma. Ralph and Rosa continued the design process in Figma, closely adhering to the client's requirements.
 
@@ -23,12 +21,10 @@ Next, we contemplated a user-friendly way to add points. Our clients did this al
 <img width="700" alt="statskeeper page" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/a8db5e61-42db-4546-a4dc-6d4cf3210af2">
 
 ## prototype animations
->work by Sascha 
 
 I went over the design and made the design interactive. This was done so that we were given the opportunity to send a prototype to the customer. The hoevers that were made were made with variable, prototype animations & smart animation, some are new techniques in figma that is still in beta. This may cause some pages or hover elements to jump slightly (we cannot do anything about this).
 
 ### all variable's
->work by Sascha
 
 <img width="700" alt="figma componenten" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/8a609d67-d2b6-439a-b0bf-e8c3a935eca9">
 
@@ -43,7 +39,6 @@ Here you can see the life prototype:<br>
 [Bekijk figma prototype](https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-49309&t=2KQBgKXR1G7E4uzn-0&scaling=min-zoom&page-id=43%3A49308&starting-point-node-id=43%3A49309)
 
 ## Design bespreken
->work by Sascha 
 
 I discussed the design with Ralph and Rosa. I explained that I used: "auto layout", "component" and "variables" to create a technically better and interactive design, I received positive feedback. I then discussed with them how the design will change and helped think about how we can best solve something. I kept asking questions so that I had a good idea of what they still wanted to make/have.
 
