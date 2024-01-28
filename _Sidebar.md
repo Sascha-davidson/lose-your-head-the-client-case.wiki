@@ -15,7 +15,8 @@
 [🔍 Analysis](./analysis)  
 [🎨 Design](./design)  
 [🏗️ Build](./build)  
-[🌍 Integration](./integration)
+[🌍 Integration](./integration)  
+[🧪 Testen](./testen)
 
 ## 👥 Team
 
@@ -26,5 +27,5 @@
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
-
-[🗒️ Notes](./notes)  
+[Deployment Strategie](./Deployment-Strategie)  
+[Stand Ups](./Stand%E2%80%90Ups)  
